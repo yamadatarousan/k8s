@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: practice
+data:
+  APP_MODE: "dev"
+  APP_MESSAGE: "hello from configmap"
+  index.html: |
+    <html>
+      <body>
+        <h1>hello from configmap</h1>
+      </body>
+    </html>
